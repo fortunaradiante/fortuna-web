@@ -1,0 +1,35 @@
+WEB DE FORTUNA RADIANTE · CÓMO PUBLICARLA EN TU DOMINIO
+=========================================================
+
+Esta carpeta (web) es la página de presentación de la app: explica todo lo que tiene,
+los planes, y tiene los botones para descargarla en Android, iPhone y PC.
+
+YA ESTÁ PUBLICADA DENTRO DE LA APP
+Al subir el zip a GitHub como siempre, la web queda en:
+   (dirección de tu app)/web/
+Ejemplo: https://TU-USUARIO.github.io/fortuna-radiante/web/
+
+PONERLA EN TU DOMINIO (lo recomendado)
+  tudominio.com          -> esta web (la puerta de entrada)
+  app.tudominio.com      -> la app
+
+1) La app en app.tudominio.com
+   - GitHub: tu repositorio -> Settings -> Pages -> Custom domain: escribe  app.tudominio.com  -> Save.
+   - En la web donde compraste el dominio (DNS), añade un registro:
+       Tipo CNAME · Nombre: app · Valor: TU-USUARIO.github.io
+   - Espera a que GitHub marque el dominio en verde y activa «Enforce HTTPS».
+
+2) Esta web en tudominio.com
+   Opción A (si tu dominio trae hosting): entra en su «Administrador de archivos»
+     y sube TODO lo que hay dentro de esta carpeta (index.html, config.js y la carpeta img)
+     a la carpeta principal (normalmente public_html).
+   Opción B (gratis): https://app.netlify.com/drop -> arrastra esta carpeta -> en
+     «Domain settings» añade tudominio.com y sigue los pasos de DNS que te indica.
+
+3) Dile a la web dónde está la app
+   En la app: Administración -> «Enlaces para instalar» -> «App web (iPhone y ordenador)»:
+     https://app.tudominio.com
+   (o edita en index.html la línea  window.FR_WEB_APP = '';)
+
+Las estadísticas, los enlaces del bróker y las opiniones salen solos de la app
+(los que tú pones en el panel). Si no hay datos, esas partes no se muestran.
