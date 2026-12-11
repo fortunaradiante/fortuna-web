@@ -533,6 +533,10 @@ body.mo{overflow:hidden}
 /* separadores suaves entre secciones */
 section+section{border-top:1px solid rgba(242,193,78,.06)}
 
+.langsel{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23e8c46a' fill='none' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 9px center;color:inherit;border:1px solid rgba(232,196,106,.45);border-radius:10px;font:600 13px/1 inherit;font-family:inherit;padding:9px 24px 9px 10px;cursor:pointer}
+.langsel:focus-visible{outline:2px solid #e8c46a;outline-offset:2px}.langsel option{background:#14100a;color:#f5ecd6}
+.langrow{display:flex;flex-wrap:wrap;gap:8px;padding:16px 18px}.langrow{align-items:center}.langrow button.on{background:#e8c46a;color:#1a1203}.langrow button{font:600 13px inherit;font-family:inherit;color:inherit;background:rgba(255,255,255,.06);border:1px solid rgba(232,196,106,.4);border-radius:9px;padding:8px 12px;cursor:pointer}
+@media (max-width:560px){.top .langsel{display:none}}
 </style>
 </head>
 <body>
@@ -981,5 +985,6 @@ section+section{border-top:1px solid rgba(242,193,78,.06)}
   var f = function () { var r = pc.getBoundingClientRect(), vh = innerHeight, k = Math.max(0, Math.min(1, (vh - r.top) / (vh * .9))); pc.style.setProperty('--hx', ((1 - k) * 22).toFixed(2) + 'deg'); pc.style.setProperty('--hs', (.92 + k * .08).toFixed(3)); };
   addEventListener('scroll', f, { passive: true }); addEventListener('resize', f); f(); })();
 </script>
+<script src="i18n.js" defer></script>
 </body>
 </html>
